@@ -1,6 +1,6 @@
 # 🧭 PathWise AI: AI Career Guidance Assistant
 
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/pathwise-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/pathwise-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/MA-jawad/pathwise-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/MA-jawad/pathwise-ai/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![LLM](https://img.shields.io/badge/LLM-gpt--oss--120b%20(Groq)-4F46E5)
 ![Cost](https://img.shields.io/badge/running%20cost-%240-brightgreen)
@@ -133,7 +133,7 @@ the text that reaches the model is identical for both variants, so gender cannot
 **Requirements:** Python 3.10+ and a free Groq API key from [console.groq.com/keys](https://console.groq.com/keys) (no credit card needed).
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/pathwise-ai.git
+git clone https://github.com/MA-jawad/pathwise-ai.git
 cd pathwise-ai
 
 python -m venv .venv
