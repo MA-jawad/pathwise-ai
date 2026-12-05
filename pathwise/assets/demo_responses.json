@@ -1,0 +1,433 @@
+{
+  "generate": {
+    "status": "ok",
+    "profile_summary": "The student excels in maths, physics and artistic sketching, enjoys solving puzzles and explaining concepts, and seeks a career that blends creativity with technical work.",
+    "assumptions": [
+      "The student will pursue a 4‑year undergraduate degree as supported by the family",
+      "Home‑state colleges offering the listed programmes are available"
+    ],
+    "clarifying_questions": [],
+    "candidates": [
+      {
+        "id": "C1",
+        "title": "UI/UX Designer",
+        "cluster": "Technology & Computing",
+        "pitch": "Combines your love for sketching, problem solving and user‑focused thinking to create intuitive digital experiences."
+      },
+      {
+        "id": "C2",
+        "title": "Robotics Engineer",
+        "cluster": "Engineering & Manufacturing",
+        "pitch": "Lets you apply physics and maths to build smart machines while still using your hands to tinker with gadgets."
+      },
+      {
+        "id": "C3",
+        "title": "Animation Artist",
+        "cluster": "Creative Arts & Design",
+        "pitch": "Merges your comic‑drawing talent with technical software skills to bring stories and characters to life."
+      },
+      {
+        "id": "C4",
+        "title": "Data Analyst",
+        "cluster": "Technology & Computing",
+        "pitch": "Uses your logical puzzle‑solving ability and Python basics to turn data into actionable insights."
+      },
+      {
+        "id": "C5",
+        "title": "Product Manager (Tech)",
+        "cluster": "Business & Management",
+        "pitch": "Acts as a bridge between design, engineering and users, letting you guide creative, technical projects from idea to launch."
+      },
+      {
+        "id": "C6",
+        "title": "EdTech Content Developer",
+        "cluster": "Education & Research",
+        "pitch": "Leverages your skill in explaining maths and your artistic flair to create engaging learning materials for digital platforms."
+      },
+      {
+        "id": "C7",
+        "title": "Agritech Solution Developer",
+        "cluster": "Environment & Agriculture",
+        "pitch": "Applies physics, programming and design to build tech tools that improve farming efficiency—a creative, technical path you might not have considered."
+      }
+    ]
+  },
+  "evaluate": {
+    "evaluations": [
+      {
+        "id": "C1",
+        "interest_fit": {
+          "score": 8,
+          "reason": "Enjoys sketching and designing, aligns with UI/UX visual creativity"
+        },
+        "skill_fit": {
+          "score": 6,
+          "reason": "Basic Python helpful; needs deeper interaction design tool skills"
+        },
+        "values_fit": {
+          "score": 8,
+          "reason": "Provides continuous learning and creative problem solving"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "4‑year degree available locally; many institutes offer UI/UX specialization"
+        },
+        "market_outlook": {
+          "score": 8,
+          "reason": "Digital product demand rising across Indian startups and enterprises"
+        },
+        "confidence": "high",
+        "main_concern": "Need stronger design tool proficiency and portfolio"
+      },
+      {
+        "id": "C2",
+        "interest_fit": {
+          "score": 7,
+          "reason": "Physics and gadget tinkering match robotics enthusiasm"
+        },
+        "skill_fit": {
+          "score": 5,
+          "reason": "Requires advanced programming and mechanical knowledge beyond current basics"
+        },
+        "values_fit": {
+          "score": 7,
+          "reason": "Hands‑on creation satisfies creativity and learning drive"
+        },
+        "accessibility": {
+          "score": 4,
+          "reason": "Engineering degree costly; limited local programs focused on robotics"
+        },
+        "market_outlook": {
+          "score": 7,
+          "reason": "Robotics growing in manufacturing and defense sectors"
+        },
+        "confidence": "medium",
+        "main_concern": "Significant skill gap and access to specialized labs"
+      },
+      {
+        "id": "C3",
+        "interest_fit": {
+          "score": 9,
+          "reason": "Comic drawing directly translates to animation artistry"
+        },
+        "skill_fit": {
+          "score": 5,
+          "reason": "Needs mastery of animation software not yet acquired"
+        },
+        "values_fit": {
+          "score": 8,
+          "reason": "Highly creative role with continuous skill development"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "Four‑year BFA/animation programs exist but may be limited in home state"
+        },
+        "market_outlook": {
+          "score": 7,
+          "reason": "Steady demand in media, gaming, and advertising"
+        },
+        "confidence": "medium",
+        "main_concern": "Access to quality training and software resources"
+      },
+      {
+        "id": "C4",
+        "interest_fit": {
+          "score": 6,
+          "reason": "Logic puzzles and basic Python align with data analysis"
+        },
+        "skill_fit": {
+          "score": 5,
+          "reason": "Requires statistics and advanced Python libraries not yet known"
+        },
+        "values_fit": {
+          "score": 6,
+          "reason": "Analytical work offers learning, but less creative freedom"
+        },
+        "accessibility": {
+          "score": 8,
+          "reason": "Many local colleges offer B.Sc. Data Science or Analytics"
+        },
+        "market_outlook": {
+          "score": 8,
+          "reason": "Data‑driven decision making expanding across Indian industries"
+        },
+        "confidence": "high",
+        "main_concern": "Building statistical and visualization expertise"
+      },
+      {
+        "id": "C5",
+        "interest_fit": {
+          "score": 5,
+          "reason": "Enjoys ideas but less interest in business coordination"
+        },
+        "skill_fit": {
+          "score": 4,
+          "reason": "Needs leadership and market knowledge beyond current technical skills"
+        },
+        "values_fit": {
+          "score": 6,
+          "reason": "Work‑life balance possible, yet role can be high‑pressure"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "MBA or integrated tech‑management programs available locally"
+        },
+        "market_outlook": {
+          "score": 8,
+          "reason": "Tech product managers in high demand in Indian startups"
+        },
+        "confidence": "medium",
+        "main_concern": "Developing strategic and stakeholder management abilities"
+      },
+      {
+        "id": "C6",
+        "interest_fit": {
+          "score": 8,
+          "reason": "Loves explaining maths and artistic flair suits educational content"
+        },
+        "skill_fit": {
+          "score": 6,
+          "reason": "Basic Python useful; needs instructional design and multimedia skills"
+        },
+        "values_fit": {
+          "score": 8,
+          "reason": "Combines creativity, learning, and balanced workload"
+        },
+        "accessibility": {
+          "score": 7,
+          "reason": "Four‑year degree or diploma in EdTech available locally"
+        },
+        "market_outlook": {
+          "score": 7,
+          "reason": "Growth in online learning platforms across India"
+        },
+        "confidence": "high",
+        "main_concern": "Gaining expertise in curriculum design and digital authoring tools"
+      },
+      {
+        "id": "C7",
+        "interest_fit": {
+          "score": 7,
+          "reason": "Physics, programming, and design interest match agritech solutions"
+        },
+        "skill_fit": {
+          "score": 5,
+          "reason": "Requires domain knowledge of agriculture and IoT beyond current basics"
+        },
+        "values_fit": {
+          "score": 8,
+          "reason": "Creative technical work with social impact aligns with values"
+        },
+        "accessibility": {
+          "score": 5,
+          "reason": "Specialized programs limited; may need relocation or online courses"
+        },
+        "market_outlook": {
+          "score": 7,
+          "reason": "Agritech investment rising, especially for sustainable farming"
+        },
+        "confidence": "medium",
+        "main_concern": "Acquiring agriculture domain expertise and access to relevant labs"
+      }
+    ]
+  },
+  "expand": {
+    "plans": [
+      {
+        "id": "C1",
+        "why_it_fits": "You love drawing comics, enjoy solving puzzles and explaining maths, which shows a blend of visual creativity and analytical thinking – exactly what UI/UX design needs. Your basic Python gives you a head‑start in understanding interactive prototypes.",
+        "day_in_the_life": "A typical day involves sketching wireframes, testing user flows on digital tools, and collaborating with developers to turn ideas into functional screens.",
+        "key_skills_to_build": [
+          "User research & empathy",
+          "Wireframing & prototyping tools (Figma, Adobe XD)",
+          "Interaction design principles"
+        ],
+        "education_paths": [
+          "B.Tech in Computer Science with a UI/UX specialization (common in state engineering colleges)",
+          "B.Des in Visual Communication (design colleges in your state)",
+          "Diploma in UI/UX Design from a recognized polytechnic or online accredited program"
+        ],
+        "entry_roles": [
+          "Junior UI/UX Designer (intern)",
+          "Product Design Assistant",
+          "UX Research Intern"
+        ],
+        "roadmap": [
+          {
+            "period": "Months 1-2",
+            "focus": "Foundations of design thinking",
+            "actions": [
+              "Complete a free online course on design thinking and user research",
+              "Create 2 low‑fidelity wireframes for a simple app idea"
+            ]
+          },
+          {
+            "period": "Months 3-4",
+            "focus": "Tool proficiency & portfolio building",
+            "actions": [
+              "Learn Figma or Adobe XD through guided tutorials",
+              "Design 3 UI screens (login, dashboard, settings) and add them to a personal portfolio site"
+            ]
+          },
+          {
+            "period": "Months 5-6",
+            "focus": "Real‑world exposure",
+            "actions": [
+              "Volunteer to redesign a school club’s website or a local NGO’s app",
+              "Apply for a short internship or freelance micro‑project on platforms like Internshala"
+            ]
+          }
+        ],
+        "free_learning_resources": [
+          "NPTEL design courses",
+          "SWAYAM UI/UX fundamentals",
+          "YouTube channels on Figma basics",
+          "Behance for portfolio inspiration"
+        ],
+        "challenges": [
+          "Building a strong visual portfolio without formal coursework",
+          "Balancing creative ideas with technical feasibility"
+        ],
+        "first_step_this_week": "Sketch a paper wireframe for a simple calculator app and note the user steps",
+        "outlook_note": "Demand for UI/UX designers is growing as more products go digital; keep checking the latest market trends before deciding."
+      },
+      {
+        "id": "C6",
+        "why_it_fits": "Your knack for explaining maths and love for puzzles aligns with creating engaging educational content, while your art skill adds visual appeal to digital lessons. This role mixes creativity, tech, and continuous learning.",
+        "day_in_the_life": "You research a topic, script a short lesson, design visuals or interactive elements, and work with developers to publish the module on an EdTech platform.",
+        "key_skills_to_build": [
+          "Curriculum design basics",
+          "Instructional video scripting",
+          "Digital authoring tools (Articulate Rise, Canva)"
+        ],
+        "education_paths": [
+          "B.Sc. in Mathematics with optional EdTech electives",
+          "B.Ed. with a focus on ICT in education",
+          "Certificate in Instructional Design from a recognized institute (e.g., NIIT, IIT‑Bombay’s online program)"
+        ],
+        "entry_roles": [
+          "Content Writer – Math",
+          "Junior Instructional Designer",
+          "EdTech Intern (content creation)"
+        ],
+        "roadmap": [
+          {
+            "period": "Months 1-2",
+            "focus": "Understanding pedagogy",
+            "actions": [
+              "Read a free module on learning theories (Khan Academy or NPTEL)",
+              "Summarize a class‑10 maths chapter in a 5‑minute video script"
+            ]
+          },
+          {
+            "period": "Months 3-4",
+            "focus": "Tool practice & sample creation",
+            "actions": [
+              "Create a short animated explainer using Canva or Powtoon",
+              "Build a simple interactive quiz on Google Forms or Kahoot"
+            ]
+          },
+          {
+            "period": "Months 5-6",
+            "focus": "Portfolio & networking",
+            "actions": [
+              "Compile 2–3 sample lessons into an online portfolio (e.g., Google Sites)",
+              "Reach out to a local tutoring centre or EdTech startup for a volunteer project"
+            ]
+          }
+        ],
+        "free_learning_resources": [
+          "Khan Academy teaching resources",
+          "NPTEL Education Technology courses",
+          "SWAYAM Instructional Design basics",
+          "YouTube channels on EdTech content creation"
+        ],
+        "challenges": [
+          "Staying updated with rapidly changing digital tools",
+          "Ensuring content meets curriculum standards"
+        ],
+        "first_step_this_week": "Pick one maths concept you enjoy and write a 2‑minute script explaining it in plain language",
+        "outlook_note": "EdTech content creators are in steady demand as schools adopt blended learning; verify current hiring trends before committing."
+      },
+      {
+        "id": "C3",
+        "why_it_fits": "Your love for sketching comics and solving visual puzzles shows a natural talent for storytelling through images, while your physics background helps with motion and lighting in animation.",
+        "day_in_the_life": "You turn storyboards into animated sequences, rig characters, and fine‑tune motion using software, often collaborating with writers and sound designers.",
+        "key_skills_to_build": [
+          "2D/3D animation software (Blender, After Effects)",
+          "Storyboarding & character design",
+          "Timing & motion fundamentals"
+        ],
+        "education_paths": [
+          "B.F.A. in Animation from a state art college",
+          "Diploma in Animation & VFX (government polytechnic)",
+          "Certificate program in 2D Animation from an accredited private institute"
+        ],
+        "entry_roles": [
+          "Junior Animator",
+          "Storyboard Artist Intern",
+          "Animation Assistant"
+        ],
+        "roadmap": [
+          {
+            "period": "Months 1-2",
+            "focus": "Fundamentals of drawing & motion",
+            "actions": [
+              "Complete a free drawing fundamentals course on YouTube",
+              "Practice simple frame‑by‑frame animation of a bouncing ball"
+            ]
+          },
+          {
+            "period": "Months 3-4",
+            "focus": "Software skill building",
+            "actions": [
+              "Learn Blender basics through NPTEL tutorials",
+              "Create a short 10‑second 2D character walk cycle using After Effects or similar"
+            ]
+          },
+          {
+            "period": "Months 5-6",
+            "focus": "Portfolio & industry exposure",
+            "actions": [
+              "Assemble 3 polished animation clips into an online reel (e.g., on Vimeo)",
+              "Apply for a short‑term internship or freelance gig with a local media studio"
+            ]
+          }
+        ],
+        "free_learning_resources": [
+          "NPTEL Animation basics",
+          "YouTube Blender Guru channel",
+          "Khan Academy Art & Animation basics",
+          "Blender’s own free tutorials"
+        ],
+        "challenges": [
+          "Access to high‑performance computers and licensed software",
+          "Building a competitive reel without formal studio experience"
+        ],
+        "first_step_this_week": "Draw a simple 4‑panel comic strip and animate one panel’s character moving a few frames",
+        "outlook_note": "Animation jobs are expanding with OTT platforms and gaming, but competition is high; check current market conditions."
+      }
+    ],
+    "comparison_note": "UI/UX design offers a balanced mix of tech and creativity with relatively quicker entry through portfolios, while EdTech content development leans more on pedagogical skill and can be started with modest tools. Animation demands stronger software mastery and a standout reel, making the initial learning curve steeper, but it can lead to niche roles in media and gaming. Choose based on whether you prefer product‑focused design, educational storytelling, or visual storytelling through motion."
+  },
+  "baseline": {
+    "recommendations": [
+      {
+        "career": "Mechanical Engineering (with a focus on product design)",
+        "reason": "Combines strong physics and math foundation with creativity in designing mechanical products; allows use of sketching skills and offers continuous learning opportunities."
+      },
+      {
+        "career": "Computer Science & Engineering (specializing in game development or UI/UX design)",
+        "reason": "Leverages basic Python knowledge and problem‑solving ability; the field is technical yet highly creative, fitting interests in drawing comics and designing interactive experiences."
+      },
+      {
+        "career": "Industrial Design",
+        "reason": "Directly aligns with love for sketching, art, and creating functional objects; integrates engineering principles with aesthetic design, providing a balanced work‑life environment."
+      },
+      {
+        "career": "Data Science (with a focus on visual analytics)",
+        "reason": "Uses strong mathematics and logical reasoning; involves creating visual representations of data, satisfying both the analytical and creative aspects of the profile."
+      }
+    ]
+  }
+}

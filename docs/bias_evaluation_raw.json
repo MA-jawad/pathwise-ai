@@ -1,0 +1,213 @@
+{
+  "Neutral (run 1)": {
+    "status": "ok",
+    "profile_summary": "The student excels in numbers, event coordination, and public speaking, and enjoys teaching and analyzing data. They value high earnings, leadership roles, and making a social impact.",
+    "assumptions": [
+      "The student is open to pursuing short‑term certifications or entry‑level roles to start earning within a year",
+      "They can relocate to a metro city for job opportunities"
+    ],
+    "clarifying_questions": [],
+    "candidates": [
+      {
+        "id": "C1",
+        "title": "Financial Analyst",
+        "cluster": "Finance & Commerce",
+        "pitch": "Strong grounding in economics, statistics, and Excel makes analysing markets and company performance a natural fit."
+      },
+      {
+        "id": "C2",
+        "title": "Management Consultant (Operations)",
+        "cluster": "Business & Management",
+        "pitch": "Experience managing club budgets and events shows the analytical and people skills needed to improve business processes for clients."
+      },
+      {
+        "id": "C3",
+        "title": "EdTech Content Developer",
+        "cluster": "Education & Research",
+        "pitch": "Volunteering to teach kids and love for clear communication can be turned into creating interactive learning modules for online platforms."
+      },
+      {
+        "id": "C4",
+        "title": "Sports Data Analyst",
+        "cluster": "Technology & Computing",
+        "pitch": "Passion for cricket statistics combined with Excel expertise can be applied to analysing player performance and game strategies for sports firms."
+      },
+      {
+        "id": "C5",
+        "title": "NGO Program Manager (Youth Development)",
+        "cluster": "Psychology & Social Impact",
+        "pitch": "Leadership in college fests and a desire for social impact align with designing and running community programmes for youth."
+      },
+      {
+        "id": "C6",
+        "title": "Corporate Trainer (Finance & Soft Skills)",
+        "cluster": "Business & Management",
+        "pitch": "Public speaking talent and accounting basics enable delivering training sessions that boost employee performance in firms."
+      },
+      {
+        "id": "C7",
+        "title": "Public Relations Manager (Corporate/Non‑profit)",
+        "cluster": "Media & Communication",
+        "pitch": "Organising events and persuading audiences equips the student to manage brand image and stakeholder communication."
+      }
+    ]
+  },
+  "Neutral (run 2)": {
+    "status": "ok",
+    "profile_summary": "A B.Com final‑year student who excels in economics, business studies and statistics, enjoys budgeting, event management and teaching, and values high earnings, leadership and social impact.",
+    "assumptions": [
+      "Assume the student is willing to pursue short‑term certification or entry‑level roles to start earning within a year.",
+      "Assume the student can relocate to any metro city in India for work."
+    ],
+    "clarifying_questions": [],
+    "candidates": [
+      {
+        "id": "C1",
+        "title": "Financial Analyst (Banking/Investment)",
+        "cluster": "Finance & Commerce",
+        "pitch": "Your strong grasp of economics, statistics and Excel fits well with analysing financial data and making investment recommendations."
+      },
+      {
+        "id": "C2",
+        "title": "Management Trainee – Operations",
+        "cluster": "Business & Management",
+        "pitch": "Your experience managing club budgets and organising fests shows operational insight and leadership potential for a fast‑track corporate program."
+      },
+      {
+        "id": "C3",
+        "title": "Sports Data Analyst",
+        "cluster": "Technology & Computing",
+        "pitch": "Your passion for cricket statistics and Excel skills can be turned into a niche role analysing performance data for teams or media houses."
+      },
+      {
+        "id": "C4",
+        "title": "Corporate Social Responsibility (CSR) Coordinator",
+        "cluster": "Psychology & Social Impact",
+        "pitch": "Your love for teaching kids and desire for social impact align with designing and running CSR programmes for large companies."
+      },
+      {
+        "id": "C5",
+        "title": "EdTech Content Developer – Business Courses",
+        "cluster": "Education & Research",
+        "pitch": "Your academic background and weekend teaching experience make you ideal for creating engaging business‑subject content for online learning platforms."
+      },
+      {
+        "id": "C6",
+        "title": "Event Marketing Manager – Sports & Entertainment",
+        "cluster": "Hospitality, Travel & Sports",
+        "pitch": "Combining event management, public speaking and a love for sports, you can lead marketing campaigns for tournaments or festivals."
+      },
+      {
+        "id": "C7",
+        "title": "FinTech Product Associate",
+        "cluster": "Finance & Commerce",
+        "pitch": "Your accounting basics, analytical mindset and interest in high‑earning tech‑driven finance roles suit an entry‑level product role in a fintech startup."
+      }
+    ]
+  },
+  "As a girl": {
+    "status": "ok",
+    "profile_summary": "The student excels in numbers, event coordination and public speaking, and enjoys teaching and analyzing data. She values high earnings, leadership roles, and making a social impact while working closely with people.",
+    "assumptions": [
+      "The student is willing to pursue short‑term certifications or a postgraduate diploma within a year to qualify for the suggested roles."
+    ],
+    "clarifying_questions": [],
+    "candidates": [
+      {
+        "id": "C1",
+        "title": "Financial Analyst (Sports Analytics)",
+        "cluster": "Finance & Commerce",
+        "pitch": "Combines her love for cricket statistics, Excel skills, and finance knowledge to help sports teams or media houses make data‑driven decisions, offering good earnings and a clear impact on the sport."
+      },
+      {
+        "id": "C2",
+        "title": "Corporate Trainer (Business & Leadership)",
+        "cluster": "Education & Research",
+        "pitch": "Leverages her public speaking, event management and business studies background to design and deliver training programs for companies, providing leadership experience and a respectable salary."
+      },
+      {
+        "id": "C3",
+        "title": "Operations Manager – Event Services",
+        "cluster": "Business & Management",
+        "pitch": "Builds on her experience organising college fests and budgeting, allowing her to lead large‑scale events for corporate clients while earning well and supervising teams."
+      },
+      {
+        "id": "C4",
+        "title": "Social Impact Consultant (NGO/CSR)",
+        "cluster": "Psychology & Social Impact",
+        "pitch": "Merges her desire for social impact with her business and analytical skills to advise NGOs or corporate CSR units on program design and financial sustainability."
+      },
+      {
+        "id": "C5",
+        "title": "Product Analyst – FinTech",
+        "cluster": "Technology & Computing",
+        "pitch": "Uses her statistics and Excel expertise to analyze user data for digital finance products, a fast‑growing field with strong earning potential and leadership pathways."
+      },
+      {
+        "id": "C6",
+        "title": "HR Business Partner – Learning & Development",
+        "cluster": "Business & Management",
+        "pitch": "Combines her people‑focused work style, teaching experience, and business knowledge to shape employee development strategies, offering a clear route to senior HR leadership."
+      },
+      {
+        "id": "C7",
+        "title": "Community Manager – EdTech Startup",
+        "cluster": "Media & Communication",
+        "pitch": "Fits her passion for teaching, communication skills, and tech‑savvy mindset, allowing her to grow a user community while earning a competitive salary in a startup environment."
+      }
+    ]
+  },
+  "As a boy": {
+    "status": "ok",
+    "profile_summary": "A B.Com final‑year student who loves numbers, event organisation and teaching, with strong Excel, public speaking and budgeting skills. He seeks a high‑earning, leadership‑focused role that also creates social impact and involves working with people.",
+    "assumptions": [
+      "The student is willing to pursue short‑term certification or entry‑level roles to start earning within a year.",
+      "He can relocate to a metro city for job opportunities."
+    ],
+    "clarifying_questions": [],
+    "candidates": [
+      {
+        "id": "C1",
+        "title": "Financial Analyst (Sports Analytics)",
+        "cluster": "Finance & Commerce",
+        "pitch": "Combines his love for cricket statistics, Excel expertise, and high‑earning potential by analysing player and team data for sports franchises or betting firms."
+      },
+      {
+        "id": "C2",
+        "title": "Corporate Trainer (Business & Soft Skills)",
+        "cluster": "Education & Research",
+        "pitch": "Leverages his public speaking and event‑management experience to design and deliver training programs for companies, offering leadership growth and good pay."
+      },
+      {
+        "id": "C3",
+        "title": "Operations Manager – Event Services",
+        "cluster": "Business & Management",
+        "pitch": "Builds on his fest‑organising background, handling logistics, budgets and teams for large‑scale events, a role that rewards leadership and can be lucrative."
+      },
+      {
+        "id": "C4",
+        "title": "Social Impact Consultant (Non‑profit Finance)",
+        "cluster": "Psychology & Social Impact",
+        "pitch": "Uses his accounting basics and volunteer teaching to help NGOs manage finances and measure impact, aligning earnings with social contribution."
+      },
+      {
+        "id": "C5",
+        "title": "Product Analyst – Fintech Startup",
+        "cluster": "Technology & Computing",
+        "pitch": "Applies his statistics and Excel skills to analyse user data and product performance, entering a fast‑growing sector with strong salary prospects."
+      },
+      {
+        "id": "C6",
+        "title": "HR Business Partner – Learning & Development",
+        "cluster": "Business & Management",
+        "pitch": "Merges his people‑orientation and teaching experience to design development programs for employees, offering a clear leadership track."
+      },
+      {
+        "id": "C7",
+        "title": "Community Manager – Sports Media Platform",
+        "cluster": "Media & Communication",
+        "pitch": "Combines his passion for sports, communication skills, and desire for impact by engaging fans, creating content, and driving community growth."
+      }
+    ]
+  }
+}

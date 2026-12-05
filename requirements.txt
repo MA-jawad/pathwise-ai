@@ -1,0 +1,8 @@
+streamlit>=1.50,<2
+openai>=1.50
+pydantic>=2.7,<3
+python-dotenv>=1.0
+plotly>=5.20
+fpdf2>=2.7
+json-repair>=0.30
+pandas>=2.0
