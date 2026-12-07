@@ -6,6 +6,7 @@
 ![Cost](https://img.shields.io/badge/running%20cost-%240-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 </h3></br>WORKING LINK :https://pathwise--ai.streamlit.app/</br></h3>
+<br>
 
 
 **PathWise helps students who are unsure about their career path.** A student describes their interests, skills and
