@@ -5,7 +5,7 @@
 ![LLM](https://img.shields.io/badge/LLM-gpt--oss--120b%20(Groq)-4F46E5)
 ![Cost](https://img.shields.io/badge/running%20cost-%240-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
-
+WORKING LINK :https://pathwise--ai.streamlit.app/
 **PathWise helps students who are unsure about their career path.** A student describes their interests, skills and
 values. PathWise then uses **Tree of Thoughts reasoning** to explore several career paths, score each one on
 explicit criteria, prune weak and duplicate options, and expand the best three, **each from a different career
